@@ -1,0 +1,71 @@
+{
+  "expo": {
+    "name": "NutritionApp",
+    "slug": "NutritionApp",
+    "owner": "monkey_d_0luffy",
+    "scheme": "nutritionapp",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 28,
+            "compileSdkVersion": 35,
+            "targetSdkVersion": 34
+          }
+        }
+      ],
+      "react-native-health-connect",
+      "@react-native-community/datetimepicker",
+      "expo-web-browser"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.monkey_d_0luffy.NutritionApp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.monkey_d_0luffy.NutritionApp",
+      "usesCleartextTraffic": true,
+      "permissions": [
+        "android.permission.ACTIVITY_RECOGNITION",
+        "android.permission.health.READ_STEPS",
+        "android.permission.health.READ_ACTIVE_CALORIES_BURNED",
+        "android.permission.health.READ_EXERCISE",
+        "android.permission.health.READ_HEART_RATE",
+        "android.permission.health.READ_DISTANCE",
+        "android.permission.health.READ_NUTRITION",
+        "android.permission.health.READ_HYDRATION",
+        "android.permission.READ_HEALTH_DATA"
+      ],
+      "minSdkVersion": 28
+    },
+    "extra": {
+      "eas": {
+        "projectId": "61424036-ce1f-4438-87fb-8815a431ccc3"
+      }
+    }
+  }
+}  
